@@ -1,0 +1,15 @@
+NEXO — VERSÃO FUNCIONAL COM CONTAS E TROCAS
+
+IMPORTANTE: não abra index.html diretamente. Esta versão usa um servidor.
+
+1) Abra a pasta nexo-real no VS Code.
+2) Instale Node.js LTS (https://nodejs.org/) se ainda não tiver.
+3) VS Code > Terminal > Novo Terminal.
+4) Digite: npm install
+5) Copie .env.example para um arquivo chamado .env e troque SESSION_SECRET por uma chave secreta longa.
+6) Digite: npm start
+7) No navegador, abra: http://localhost:3000
+
+Para testar troca entre duas pessoas: crie uma conta, publique habilidade; abra uma janela anônima, crie outra conta, envie pedido; aceite na primeira conta e converse.
+
+Leia README.md para explicações completas, acesso na mesma rede e cuidados antes de publicar na internet.
